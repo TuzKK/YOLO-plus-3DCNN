@@ -4,11 +4,11 @@
 
 ## 目录结构
 
-- `dataset/`：影像数据（按 `SeriesInstanceUID/` 存放 `.dcm`）`--ignored/`
-- `dataset_csv/`：官方/整理后的 CSV（如 `train.csv`、`train_localizers.csv`）`--ignored/`
+- `dataset/`：影像数据（按 `SeriesInstanceUID/` 存放 `.dcm`）  `--ignored`
+- `dataset_csv/`：官方/整理后的 CSV（如 `train.csv`、`train_localizers.csv`）  `--ignored`
 - `dataset_process/`：本地可用样本的划分文件（如 `train_split.csv`、`val_split.csv`）
 - `related_codes/`：训练与推理代码、YOLO 工程
-- `models/`：训练得到的权重文件（如 ResNet 与 YOLO best）`--ignored/`
+- `models/`：训练得到的权重文件（如 ResNet 与 YOLO best）  `--ignored`
 - `my_log/`：规划文档、流程总结、评估/推理输出等 Markdown 记录
 
 ## 快速理解项目：重要文件
