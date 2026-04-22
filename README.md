@@ -31,10 +31,14 @@
   - 路径：`d:\DLP_dataset\my_log\dificiency_and_prosperitys.md`
   - 内容：当前主要不足与后续优先工作（如数据量、ROI 标注完整度、域偏移与评估口径等）。
 
+## 流程示意图（学术图）
+
+- `images_outcome/pipeline_overview.svg`：流程总览（矢量图，适合论文/汇报插图）
+- `images_outcome/pipeline_example.png`：单切片示例（YOLO ROI → ROI crop → 二分类输出）
+
 ## 代码入口（概览）
 
 - `related_codes/train_3d_resnet18.py`：3D ResNet-18 训练入口
 - `related_codes/infer_val.py`：3D ResNet-18 对 train/val 的独立推理输出
 - `related_codes/infer_combined_val.py`：YOLO ROI → 3D 裁剪 → ResNet 的联合推理输出
 - `related_codes/YOLO_4_ROI/`：YOLO 数据准备、训练与评估脚本及产物目录
-
